@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the **LLM Helper Functions** Wiki!
 
 This repository provides a set of utilities for interacting with large language model (LLM) APIs, including support for both OpenAI and Ollama. The key functionalities include:
